@@ -1,6 +1,6 @@
 [Welcome to the peaks.js wiki!](https://github.com/aibolem/peaks.js/wiki/Home/)
 
-
+# Ny package.json (Раскаже период Язон) schtimt! ... ბბაბოციაა ...
 
 https://aibolem.github.io/peaks.js/demo/index.html
 
