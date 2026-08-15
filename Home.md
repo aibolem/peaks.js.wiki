@@ -6,6 +6,12 @@ https://aibolem.github.io/peaks.js/demo/index.html
 
 
 
+https://codepen.io/barionleg/pen/XJpwGMN
+https://codepen.io/barionleg/full/XJpwGMN
+
+<img width="495" height="244" alt="image" src="https://github.com/user-attachments/assets/98a2cc7c-2a10-4d59-a0fb-66ce95eaa94f" />
+
+
 
 
 **Note:** Ongoing development of this project has moved to https://codeberg.org/chrisn/peaks.js.
