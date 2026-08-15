@@ -1,5 +1,74 @@
 [Welcome to the peaks.js wiki!](https://github.com/aibolem/peaks.js/wiki/Home/)
 
+https://aibolem.github.io/peaks.js/demo/index2.html
+
+<img width="398" height="438" alt="image" src="https://github.com/user-attachments/assets/8783c4f4-aa7d-4001-8ac3-605280a7fa23" />
+
+https://aibolem.github.io/peaks.js/demo/index.html
+
+<img width="391" height="335" alt="image" src="https://github.com/user-attachments/assets/42668526-ff0b-4166-b83c-e483a3b273ef" />
+
+
+in index 1 probably error inside:
+
+```
+for (var i = 0; i < segments.length; i++) {
+
+   var segment = segments[i];
+    
+   var row = '<tr>' +
+   '<td>' + segment.id + '</td>' +
+   '<td><input data-action="update-segment-label" type="text" value="' + segment.labelText + '" data-id="' + segment.id + '"/></td>' +
+   '<td><input data-action="update-segment-start-time" type="number" value="' + segment.startTime + '" data-id="' + segment.id + '"/></td>' +
+   '<td><input data-action="update-segment-end-time" type="number" value="' + segment.endTime + '" data-id="' + segment.id + '"/></td>' +
+   '<td>' + '<a href="#' + segment.id + '" data-action="play-segment" data-id="' + segment.id + '">Play</a>' + '</td>' +
+   '<td>' + '<a href="#' + segment.id + '" data-action="loop-segment" data-id="' + segment.id + '">Loop</a>' + '</td>' +
+   '<td>' + '<a href="#' + segment.id + '" data-action="remove-segment" data-id="' + segment.id + '">Remove</a>' + '</td>' +
+   '</tr>';
+    
+   html += row;
+   }
+
+```
+
+# d3e not loading 
+
+https://aibolem.github.io/waveform-data.js/demo/d3.html
+
+<img width="606" height="218" alt="image" src="https://github.com/user-attachments/assets/9c10f555-4b26-4f45-b677-c848696bf457" />
+
+
+https://aibolem.github.io/peaks.js/demo/webaudio.html
+
+<img width="391" height="300" alt="image" src="https://github.com/user-attachments/assets/b34c494e-86c9-411c-9a40-06407ea5a520" />
+
+https://aibolem.github.io/peaks.js/demo/zoomable-waveform.html
+
+<img width="387" height="270" alt="image" src="https://github.com/user-attachments/assets/6bad1760-dc04-4d5c-806e-9dbaf10a43a5" />
+
+https://aibolem.github.io/peaks.js/demo/overview-waveform.html
+
+<img width="390" height="256" alt="image" src="https://github.com/user-attachments/assets/566de9b6-314c-4a88-9fe1-c47a0f3bbecb" />
+
+https://aibolem.github.io/peaks.js/demo/cue-events.html
+
+<img width="388" height="281" alt="image" src="https://github.com/user-attachments/assets/1b05b6f0-9daa-4f34-8155-01baadafb452" />
+
+https://aibolem.github.io/peaks.js/demo/set-source.html
+
+https://aibolem.github.io/peaks.js/demo/multi-channel.html
+
+https://aibolem.github.io/peaks.js/demo/custom-markers/
+
+https://aibolem.github.io/peaks.js/demo/overlay-segments.html
+
+https://aibolem.github.io/peaks.js/demo/external-player.html
+
+<img width="392" height="277" alt="image" src="https://github.com/user-attachments/assets/427b7415-0fa4-4166-9062-d67cb30b17a2" />
+
+https://aibolem.github.io/peaks.js/demo/scrollbar.html
+
+
 # Ny package.json (Раскаже период Язон) schtimt! ... ბბაბოციაა ...
 
 https://aibolem.github.io/peaks.js/demo/index.html
