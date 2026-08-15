@@ -618,3 +618,15 @@ Thank you to all our [contributors](https://github.com/bbc/peaks.js/graphs/contr
 # Copyright
 
 Copyright 2025 British Broadcasting Corporation
+
+
+https://web.archive.org/web/20191101001428/https://waveform.prototyping.bbc.co.uk/
+
+<img width="481" height="538" alt="image" src="https://github.com/user-attachments/assets/3124dab9-36e5-4139-9249-4dea9f6ed6bf" />
+
+
+http://audiovideo.jeffreyeverhart.com/audio-annotation/peaks.html
+
+<img width="905" height="537" alt="image" src="https://github.com/user-attachments/assets/3ce29763-b872-49af-8e4a-09cedc8755d4" />
+
+
