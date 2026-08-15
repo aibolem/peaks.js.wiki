@@ -169,6 +169,8 @@ https://codepen.io/barionleg/full/XJpwGMN
 
 ```
 
+thanks 2:  https://github.com/cdnjs/cdnjs/pull/11138
+
 
 **Note:** Ongoing development of this project has moved to https://codeberg.org/chrisn/peaks.js.
 
