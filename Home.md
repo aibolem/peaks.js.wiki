@@ -629,4 +629,8 @@ http://audiovideo.jeffreyeverhart.com/audio-annotation/peaks.html
 
 <img width="905" height="537" alt="image" src="https://github.com/user-attachments/assets/3ce29763-b872-49af-8e4a-09cedc8755d4" />
 
+https://web.archive.org/web/20140326132212/http://www.bbc.co.uk/rd/blog/2013/10/audio-waveforms
+
+<img width="592" height="674" alt="image" src="https://github.com/user-attachments/assets/e3cd9279-047e-47ab-ab53-70383bfb4518" />
+
 
